@@ -1,1 +1,9 @@
 
+{
+  "name": "netlify-logger-project",
+  "version": "1.0.0",
+  "description": "Log system deployed on Netlify",
+  "dependencies": {
+    "nodemailer": "^6.9.13" 
+  }
+}
